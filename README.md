@@ -1,151 +1,120 @@
-# [The Academic CV That Gets You Hired](https://github.com/HugoBlox/hugo-theme-academic-cv)
+# Marco Bertini Academic Website
 
-[![Screenshot](.github/preview.webp)](https://hugoblox.com/templates/academic-cv/start/?utm_source=github&utm_medium=readme)
+This is the Hugo site repository. It keeps the HugoBlox template dependencies separate from the site's own content, source files, generated publications, and publishing tools so template updates do not overwrite personal material.
 
-<h1 align="center">The Portfolio That Works While You Sleep</h1>
+## Repository layout
 
-<p align="center">
-  <strong>Your unfair advantage in academia.</strong><br/>
-  Stop sending PDFs into the void. Build a living portfolio that boosts citations and lands offers.<br/>
-  Trusted by 250,000+ researchers at <strong>MIT, Stanford, and Google</strong>.
-</p>
+| Path | Purpose | Editing rule |
+|---|---|---|
+| `go.mod`, `go.sum`, `.github/`, `package.json`, `hugoblox.yaml` | HugoBlox modules and template tooling | Update deliberately; compare starter-template changes before copying them |
+| `config/`, `content/`, `data/`, `assets/`, `static/`, `layouts/` | Site settings, hand-written pages, profile, styling, files and local shortcodes | Your site; edit here |
+| `sources/bib/` | BibTeX source files | Edit these instead of generated publication pages |
+| `sources/publication_overrides.yaml` | Hand-curated metadata keyed by BibTeX ID | Add tags, slugs, featured status, links, summaries, and other metadata here |
+| `sources/cv/` | Public English Word CV and import rules | Do not put private CV material here |
+| `scripts/`, `Makefile` | Import, build, and lab-upload commands | Project automation |
+| `_generated/publications/` | Publication pages generated from BibTeX | Never edit by hand; re-import replaces this directory's contents |
+| `public/`, `resources/`, `node_modules/`, `.venv/` | Build output and local dependencies | Generated/ignored; do not commit |
 
-<p align="center">
-  <a href="https://hugoblox.com/templates/academic-cv/start?utm_source=github&utm_medium=readme"><b>🚀 Launch Free (60s)</b></a>
-  &nbsp;•&nbsp;
-  <a href="https://hugoblox.com/templates/?open=academic-cv&loading=true&utm_source=github&utm_medium=readme">Live Demo</a>
-  &nbsp;•&nbsp;
-  <a href="https://marketplace.visualstudio.com/items?itemName=hugoblox.hugoblox-studio"><b>Visual Editor</b></a>
-</p>
+The original `../CV/` and `../scripts/` folders are left outside this repository as backups. The Italian CV contains private details and must not be copied here. Only the seven `.bib` source files were copied into `sources/bib/`.
 
-<p align="center">
-  <a href="https://discord.gg/z8wNYzb"><img src="https://img.shields.io/discord/722225264733716590?label=Join%20Discord&style=social" alt="Discord"></a>
-  <a href="https://github.com/HugoBlox/hugo-theme-academic-cv"><img src="https://img.shields.io/github/stars/HugoBlox/hugo-theme-academic-cv?label=Star%20Academic%20CV&style=social" alt="GitHub Stars"></a>
-</p>
+## One-time setup
 
----
-
-## Why This Template?
-
-Most CVs are static PDFs that get lost in the pile. This is an **intelligent portfolio** that works 24/7 to advance your career.
-
-- **🔮 Future-Proof:** Your content lives in simple **Markdown**. No database to break, no lock-in.
-- **🤖 AI-Ready:** Optimized for search engines and LLMs, so your work is found and cited.
-- **⚡ Zero Maintenance:** Auto-import citations from BibTeX and focus on research.
-- **✍️ Edit Visually:** Use **HugoBlox Studio** in VS Code — no coding needed. Full capabilities in Pro.
-
-<p align="center">
-  <a href="https://hugoblox.com/templates/academic-cv/start?utm_source=github&utm_medium=readme">
-    <img src="https://img.shields.io/badge/⚡️%20Get%20Your%20CV%20in%2060s-ff4655?style=for-the-badge" 
-    alt="Deploy this template" width="400">
-  </a>
-</p>
-
-![HugoBlox Studio in Action](https://raw.githubusercontent.com/HugoBlox/kit/main/.github/media/studio/slide-1.webp)
-*HugoBlox Studio: Drag-and-drop page builder inside VS Code.*
-
-> "My citations went up 3x after switching to this template. The citation auto-sync feature is a lifesaver."
-> — **Dr. Zhang**, AI Research Scientist, Meta
-
----
-
-## Who This Is For
-
-- Students and grads applying to top labs and industry roles
-- Researchers who want a living, citable portfolio
-- Faculty/PIs showcasing publications, talks, and group news
-
----
-
-## Features
-
-| Feature | Benefit |
-| :--- | :--- |
-| **Markdown, Jupyter, RStudio** | Write in the tools you already use. |
-| **Auto-Update Citations** | Drop in a BibTeX file; formatted lists generated automatically. |
-| **Visual Editor** | Drag-and-drop blocks to build pages in minutes. |
-| **Global CDN** | Blazing fast load times (100/100 Lighthouse scores). |
-| **Privacy First** | You own your data. Host for free on GitHub Pages. |
-
----
-
-## Notebook → Posts and Slides
-
-- Publish your actual `.ipynb` as beautiful long-form posts — code, outputs, and narrative kept intact.
-- Slides in Markdown with Reveal.js: math, syntax highlight, diagrams, speaker notes.
-- Coming soon: **Notebook → Slides (beta)**. Request early access in Discord.
-
-Learn more: docs on [Notebooks](https://docs.hugoblox.com/reference/markdown/#-notebooks) and [Slides](https://docs.hugoblox.com/guides/slides/).
-
----
-
-## Why Go Pro (from $8/m)
-
-- Enhanced HugoBlox Studio visual editor — save 10–20 hours setting up and polishing
-- Premium CV & Resumé designs — make an unforgettable first impression
-- Pro blocks, remove attribution, and priority support
-
----
-
-## Free vs Pro
-
-| Feature | Academic CV (Free) | Academic CV Pro & Resumé Pro |
-| --- | --- | --- |
-| Design | Professional & clean | Premium designs |
-| Layouts | Standard sections | Advanced timelines & layouts |
-| Courses/Lectures | Basic | Fully-Featured |
-| First Impression | Strong | Unforgettable |
-| Discord Support | Community | Priority |
-
-<p align="center">
-  <a href="https://hugoblox.com/pricing?utm_source=github&utm_medium=readme"><b>💎 Upgrade to Pro</b></a><br/>
-  <a href="https://hugoblox.com/templates/academic-cv-pro/start?utm_source=github&utm_medium=readme">✨ Deploy Academic CV Pro</a>
-  &nbsp;•&nbsp;
-  <a href="https://hugoblox.com/templates/resume-pro/start?utm_source=github&utm_medium=readme">📄 Deploy Resumé Pro</a>
-</p>
-
----
-
-## Get Started
-
-### Option 1: No-Code (Fastest)
-Launch a fully hosted site in your browser. No software to install.
-
-👉 [**Launch in Browser (Free)**](https://hugoblox.com/templates/academic-cv/start?utm_source=github&utm_medium=readme)
-
-### Option 2: Studio (Visual Editor)
-1) Install [HugoBlox Studio](https://marketplace.visualstudio.com/items?itemName=hugoblox.hugoblox-studio) for VS Code  
-2) Open this project and edit visually
-
-### Option 3: CLI (Developers)
-1) Install [Hugo](https://docs.hugoblox.com/start/cli/)
-2) Create your site with the CLI:
+Use the Hugo version pinned in `hugoblox.yaml` (`0.170.1`), Node.js, and pnpm. Install the Python tools for the publication importer:
 
 ```bash
-npx hugoblox create site --template academic-cv
+# From the academic-cv/ repository root:
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scripts/requirements.txt
+pnpm install
 ```
 
----
+Pandoc is optional unless importing a Word CV (`brew install pandoc`). If the site is cloned elsewhere, run commands from its root; the Python import scripts also resolve their default paths relative to this repository.
 
-## FAQ
+## Updating publications from BibTeX
 
-- Do I need to know Hugo? No — you can edit visually or write Markdown.
-- Can I host for free? Yes — GitHub Pages/Netlify are supported.
-- Can I export/migrate later? Yes — your site is just files.
-- Can I cancel Pro anytime? Yes.
+1. Edit or add `.bib` files under `sources/bib/`. Use unique BibTeX IDs across all files and include `year`, `month` (when known), `doi`, `url`, and `keywords` where possible.
+2. Put site-specific metadata in `sources/publication_overrides.yaml`, keyed by the exact BibTeX ID. The importer also applies source-file defaults from `scripts/import_publications.yaml` (for example, editorial and outreach categories).
+3. Generate the pages:
 
----
+   ```bash
+   make pubs
+   ```
 
-## Community & Support
+4. Review the changes, especially publication types, titles/author names, and tags:
 
-- 💬 [**Discord Community**](https://discord.gg/z8wNYzb)
-- 📚 [**Documentation**](https://docs.hugoblox.com/?utm_source=github&utm_medium=readme)
-- 🐦 [**Follow on X**](https://x.com/LoreLabs_)
-- ⭐ [**Star on GitHub**](https://github.com/HugoBlox/kit)
+   ```bash
+   git status --short
+   git diff --stat -- _generated/publications sources
+   ```
 
----
+   `make pubs` regenerates the directory, so edits made directly inside `_generated/publications/` will be replaced. The `Dissemination` tag on `bioarch-2025` and the distinct slug for the `mtap-2016` editorial are examples of metadata kept in the overrides file.
 
-MIT © 2016-Present [George Cushen](https://georgecushen.com)
+## Updating the CV from Word
 
-<!--START_SECTION:news-->
-<!--END_SECTION:news-->
+Only use a **public English** Word document. Put it at `sources/cv/cv_en.docx`; never copy the private Italian CV from `../CV/` into this public repository. Update `sources/cv/import.yaml` if the Word document uses different headings for personal data or its publication list. The importer drops matching sections and configured `drop_lines`, but a human privacy review is still required.
+
+Create a Markdown draft and extract images:
+
+```bash
+make cv
+```
+
+Review and edit `sources/cv/cv_en.md` carefully. Remove any remaining private details, remove/rewrite publication material (the authoritative list comes from BibTeX), and make any necessary corrections. Then, only after review, apply that exact draft to the body of the live CV page while retaining its front matter:
+
+```bash
+make cv-apply
+```
+
+The importer copies extracted media into `static/cv-media/`. Review the site with `make preview` and inspect the resulting CV page before publishing.
+
+## Preview and static build
+
+```bash
+make preview
+make build
+```
+
+`make build` builds using the production configuration in `config/production/hugo.yaml` (currently `https://www.micc.unifi.it/bertini/`), runs Hugo with minification, garbage collection and stale-output cleanup, and creates the Pagefind index. The deploy target is set to `none`, so pushes do not publish a GitHub Pages copy. Check `public/` after a successful build; that folder is the complete static site to upload.
+
+## Uploading to the lab server
+
+Ask lab IT for the public URL and an SSH/SFTP account plus the dedicated destination directory. Configure the local ignored file:
+
+```bash
+cp scripts/deploy.conf.example scripts/deploy.conf
+```
+
+Edit `scripts/deploy.conf` and set `DEPLOY_TARGET`, for example `user@server:/var/www/html/bertini/`. Then build and inspect the dry run:
+
+```bash
+make build
+./scripts/deploy.sh --dry-run
+```
+
+Upload without deleting remote files using:
+
+```bash
+./scripts/deploy.sh --publish
+```
+
+Only add `--delete` if the remote directory is dedicated exclusively to this site: rsync will remove remote files that are not in `public/`. The deployment script requires an explicit `--publish`; without it, it is a dry run. Do not configure or use FTP credentials in the repository.
+
+After upload, check the homepage CSS and images, the publications/CV pages, search, a missing-page URL, and the canonical URL. `public/` contains the contents to upload: its `index.html` should end up directly in the server's site directory.
+
+## Updating the HugoBlox template
+
+There are two different update streams:
+
+1. **Theme modules:** `make update-theme` updates the module versions in `go.mod`/`go.sum`. Review the diff, run `make build`, and commit the tested change.
+2. **Starter repository files:** compare upstream changes selectively rather than merging its full `content/` tree over your site. The `upstream` remote is configured; for example:
+
+   ```bash
+   git fetch upstream
+   git diff HEAD upstream/main -- .github package.json pnpm-lock.yaml .npmrc hugoblox.yaml config/_default/module.yaml
+   ```
+
+   Copy or adapt only changes you have reviewed. Keep your site-specific configuration and all of `content/`, `data/`, `sources/`, `scripts/`, and `_generated/` intact. The custom Hugo mounts in `config/_default/module.yaml` make generated publications an independent input to the content tree.
+
+## Normal update cycle
+
+Edit the BibTeX or reviewed Word source → `make pubs` and/or `make cv` → inspect changes → `make preview` → `make build` → inspect the deploy dry run → upload with `--publish` → commit/push the source and generated pages for backup.

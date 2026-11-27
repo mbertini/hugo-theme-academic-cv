@@ -1,0 +1,8 @@
+# Exact Markdown heading text whose entire section should be omitted.
+# Add every private-data and publication-list heading used in the public English CV.
+drop_headings:
+  - Personal details
+  - Personal information
+  - Complete list of publications
+  - List of publications
+  - Publications

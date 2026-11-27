@@ -4,7 +4,7 @@
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
 # Website name (set in params.yaml under hugoblox.branding.name)
-title: ''
+title: 'Marco Bertini'
 # Website URL
 baseURL: 'https://example.com/'
 
@@ -22,11 +22,11 @@ removePathAccents: true
 ############################
 
 cascade:
-  - _target:
+  - target:
       path: /slides/**
       kind: page
     outputs: [HTML, present]
-  - _target:
+  - target:
       path: /**
     reading_time: false
     hide_date: true
@@ -51,9 +51,11 @@ outputs:
   section: [HTML, RSS]
 imaging:
   resampleFilter: lanczos
-  quality: 90
   anchor: smart
-  hint: picture
+  jpeg:
+    quality: 90
+  webp:
+    hint: picture
 timeout: 600000
 taxonomies:
   author: authors
@@ -65,5 +67,7 @@ markup:
     lineNos: false
 security:
   _merge: deep
+  exec:
+    allow: ['^(dart-)?sass(-embedded)?$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
 sitemap:
   _merge: deep

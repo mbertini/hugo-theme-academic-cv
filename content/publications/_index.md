@@ -3,6 +3,7 @@ title: Publications
 summary: Publications by type
 layout: single
 toc: true
+show_date: false
 ---
 
 ## Journal Articles

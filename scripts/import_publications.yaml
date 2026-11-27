@@ -1,0 +1,15 @@
+owner:
+  last: "Bertini"
+  first_prefixes:
+    - "Marco"
+    - "M"
+
+# Defaults by source file keep editorial and outreach work out of the journal list.
+file_defaults:
+  marco_editorials:
+    publication_type: article-magazine
+  marco_divulgazione:
+    publication_type: article-magazine
+    tags: [Dissemination]
+  marco_italian_conferences:
+    publication_type: paper-conference

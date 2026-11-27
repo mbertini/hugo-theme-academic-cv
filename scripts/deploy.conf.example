@@ -1,0 +1,3 @@
+# Copy this file to deploy.conf and set the target provided by your lab's IT staff.
+# Example: user@server.example.edu:/var/www/html/bertini/
+DEPLOY_TARGET='user@server.example.edu:/path/to/your/site/'

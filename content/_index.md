@@ -14,7 +14,7 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
       text: |-
-        Hi ! I'm Marco Bertini and I'm Associate Professor in Computer Science at the University of Florence (Italy), with over 25 of experience in 
+        Hi! I'm Marco Bertini and I'm Associate Professor in Computer Science at the University of Florence (Italy), with over 25 years of experience in 
         computer vision, multimedia analysis, indexing, and retrieval, contributing to advancements in multimedia research and EU-funded projects.
         I'm working at the [Media Integration and Communication Center (MICC)](https://www.micc.unifi.it) at the [University of Florence](https://www.unifi.it/), 
         where I serve as Director of the center since 2020.

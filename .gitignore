@@ -27,6 +27,7 @@ hugo_stats.json
 
 # Dependencies
 node_modules/
+.venv/
 
 # ============================================================================
 # Environment & Configuration
@@ -36,6 +37,7 @@ node_modules/
 .env
 .env.local
 .env.*.local
+scripts/deploy.conf
 
 # ============================================================================
 # Generated Content

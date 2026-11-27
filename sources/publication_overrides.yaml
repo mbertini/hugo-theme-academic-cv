@@ -1,0 +1,6 @@
+# Optional per-BibTeX-key metadata that should survive every re-import.
+overrides:
+  bioarch-2025:
+    tags: [Dissemination]
+  mtap-2016:
+    slug: mtap-editorial-2016
