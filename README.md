@@ -6,7 +6,7 @@ This is the Hugo site repository. It keeps the HugoBlox template dependencies se
 
 | Path | Purpose | Editing rule |
 |---|---|---|
-| `go.mod`, `go.sum`, `.github/`, `package.json`, `hugoblox.yaml` | HugoBlox modules and template tooling | Update deliberately; compare starter-template changes before copying them |
+| `go.mod`, `go.sum`, `.github/`, `package.json`, `pnpm-lock.yaml`, `.npmrc`, `hugoblox.yaml` | HugoBlox modules and template tooling; `.npmrc` keeps Hugo's Tailwind CLI compatible with pnpm | Update deliberately; compare starter-template changes before copying them |
 | `config/`, `content/`, `data/`, `assets/`, `static/`, `layouts/` | Site settings, hand-written pages, profile, styling, files and local shortcodes | Your site; edit here |
 | `sources/bib/` | BibTeX source files | Edit these instead of generated publication pages |
 | `sources/publication_overrides.yaml` | Hand-curated metadata keyed by BibTeX ID | Add tags, slugs, featured status, links, summaries, and other metadata here |
@@ -74,7 +74,9 @@ make preview
 make build
 ```
 
-`make build` builds using the production configuration in `config/production/hugo.yaml` (currently `https://www.micc.unifi.it/bertini/`), runs Hugo with minification, garbage collection and stale-output cleanup, and creates the Pagefind index. The deploy target is set to `none`, so pushes do not publish a GitHub Pages copy. Check `public/` after a successful build; that folder is the complete static site to upload.
+`make build` uses the production configuration in `config/production/hugo.yaml` (currently `https://www.micc.unifi.it/bertini/`), runs Hugo with minification, garbage collection and stale-output cleanup, and creates the Pagefind index. GitHub Actions runs this same build on pushes to `main`, pull requests targeting `main`, and manual runs. The check uses the Hugo version pinned in `hugoblox.yaml` and the pnpm version declared in `package.json`, then verifies the homepage, publication output, production URL, and Pagefind index. It does not upload an artifact or deploy the site.
+
+This workflow only checks the build; it does not control repository-level GitHub Pages settings. If the lab server is the only intended host, disable GitHub Pages separately in the repository's **Settings → Pages**. For the lab upload, inspect `public/` after a successful build; it contains the complete static site.
 
 ## Uploading to the lab server
 

@@ -88,7 +88,8 @@ jobs:
             - Applied automatic migrations (if any)
             
             **Verification:**
-            - [ ] Check the Deploy Preview to ensure everything looks correct.
+            - [ ] Wait for the lab-site build check to pass.
+            - [ ] Run `make preview` locally and inspect the changed pages.
             - [ ] Merge this PR to apply the updates.
           branch: "chore/upgrade-hugoblox-${{ github.run_id }}"
           delete-branch: true
